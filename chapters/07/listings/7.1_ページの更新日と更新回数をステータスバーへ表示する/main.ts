@@ -17,7 +17,7 @@ export default class TimelinePlugin extends Plugin {
             })
         );
         this.registerEvent(
-            this.app.workspace.on('editor-change', () => {;
+            this.app.workspace.on('editor-change', () => {
                 this.updateStatusBar();
             })
         );
@@ -45,7 +45,7 @@ export default class TimelinePlugin extends Plugin {
     }
 
     private getUpdateNum(file_path: string): number {
-        const update_dates: UpdateDates = this.app.loadLocalStorage(file_path)
+        const update_dates: UpdateDates = this.app.loadLocalStorage(file_path);
         return update_dates?.['update_dates'].length ?? 0;
     }
 }
