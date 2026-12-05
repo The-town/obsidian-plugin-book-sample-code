@@ -1,8 +1,0 @@
-{
-  "id": "book-chap04-24",
-  "name": "第4章 Vault（create）",
-  "version": "1.0.0",
-  "minAppVersion": "1.4.0",
-  "description": "vault.create でファイルを作る",
-  "isDesktopOnly": false
-}

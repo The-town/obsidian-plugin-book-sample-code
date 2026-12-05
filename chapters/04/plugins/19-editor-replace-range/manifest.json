@@ -1,8 +1,0 @@
-{
-  "id": "book-chap04-19",
-  "name": "第4章 Editor（replaceRange）",
-  "version": "1.0.0",
-  "minAppVersion": "1.4.0",
-  "description": "カーソル位置へ行数を挿入する",
-  "isDesktopOnly": false
-}

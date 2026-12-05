@@ -1,0 +1,8 @@
+{
+  "id": "book-chap5-commands-editorcallback",
+  "name": "第5章 Commands（editorCallback）",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "editorCallback でエディターへ文字列を入れるコマンド",
+  "isDesktopOnly": false
+}

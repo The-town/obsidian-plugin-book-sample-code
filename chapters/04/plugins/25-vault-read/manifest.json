@@ -1,8 +1,0 @@
-{
-  "id": "book-chap04-25",
-  "name": "第4章 Vault（read）",
-  "version": "1.0.0",
-  "minAppVersion": "1.7.2",
-  "description": "getFileByPath と read でファイルを読む",
-  "isDesktopOnly": false
-}

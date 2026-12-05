@@ -1,8 +1,0 @@
-{
-  "id": "book-chap04-15",
-  "name": "第4章 ローカルストレージ",
-  "version": "1.0.0",
-  "minAppVersion": "1.4.0",
-  "description": "saveLocalStorage と loadLocalStorage の例",
-  "isDesktopOnly": false
-}

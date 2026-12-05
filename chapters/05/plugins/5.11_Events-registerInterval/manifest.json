@@ -1,0 +1,8 @@
+{
+  "id": "book-chap5-events-interval",
+  "name": "第5章 Events（registerInterval）",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "registerInterval で1秒ごとに Notice を出す",
+  "isDesktopOnly": false
+}

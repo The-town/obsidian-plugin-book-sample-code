@@ -1,8 +1,0 @@
-{
-  "id": "book-chap04-03",
-  "name": "第4章 コマンド（editorCallback）",
-  "version": "1.0.0",
-  "minAppVersion": "1.4.0",
-  "description": "editorCallback でエディターへ文字列を入れるコマンド",
-  "isDesktopOnly": false
-}

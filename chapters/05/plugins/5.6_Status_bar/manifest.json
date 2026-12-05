@@ -1,0 +1,8 @@
+{
+  "id": "book-chap5-status-bar",
+  "name": "第5章 Status bar",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "ステータスバーへ要素を追加する",
+  "isDesktopOnly": false
+}

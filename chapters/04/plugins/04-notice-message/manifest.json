@@ -1,8 +1,0 @@
-{
-  "id": "book-chap04-04",
-  "name": "第4章 Notice（messageEl）",
-  "version": "1.0.0",
-  "minAppVersion": "1.4.0",
-  "description": "Notice と messageEl で通知するコマンド",
-  "isDesktopOnly": false
-}

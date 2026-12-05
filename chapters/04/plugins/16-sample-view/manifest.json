@@ -1,8 +1,0 @@
-{
-  "id": "book-chap04-16",
-  "name": "第4章 カスタムView",
-  "version": "1.0.0",
-  "minAppVersion": "1.4.0",
-  "description": "ItemView を右ペインに開く",
-  "isDesktopOnly": false
-}

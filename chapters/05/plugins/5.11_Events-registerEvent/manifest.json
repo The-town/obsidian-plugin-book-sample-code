@@ -1,0 +1,8 @@
+{
+  "id": "book-chap5-events-register",
+  "name": "第5章 Events（registerEvent）",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "registerEvent の登録形",
+  "isDesktopOnly": false
+}

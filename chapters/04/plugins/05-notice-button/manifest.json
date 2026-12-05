@@ -1,8 +1,0 @@
-{
-  "id": "book-chap04-05",
-  "name": "第4章 Notice（ボタン）",
-  "version": "1.0.0",
-  "minAppVersion": "1.4.0",
-  "description": "Notice 内のボタンで別の通知を出すコマンド",
-  "isDesktopOnly": false
-}

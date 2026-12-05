@@ -1,0 +1,8 @@
+{
+  "id": "book-chap5-markdown-code-block",
+  "name": "第5章 Markdown code block",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "zenkaku コードブロックの全角スペースを置き換える",
+  "isDesktopOnly": false
+}

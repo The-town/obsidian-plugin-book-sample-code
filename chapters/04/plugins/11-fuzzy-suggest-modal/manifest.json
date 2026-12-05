@@ -1,8 +1,0 @@
-{
-  "id": "book-chap04-11",
-  "name": "第4章 FuzzySuggestModal",
-  "version": "1.0.0",
-  "minAppVersion": "1.4.0",
-  "description": "あいまい検索の FuzzySuggestModal",
-  "isDesktopOnly": false
-}

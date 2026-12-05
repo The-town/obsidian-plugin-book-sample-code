@@ -1,0 +1,8 @@
+{
+  "id": "book-chap5-markdown-post-processor",
+  "name": "第5章 Markdown post processing",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": ":pjcode: をコードとして置き換える",
+  "isDesktopOnly": false
+}

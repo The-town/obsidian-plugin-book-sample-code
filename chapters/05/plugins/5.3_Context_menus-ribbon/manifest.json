@@ -1,0 +1,8 @@
+{
+  "id": "book-chap5-context-menus-ribbon",
+  "name": "第5章 Context menus（リボン）",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "リボンアイコンからメニューを開く",
+  "isDesktopOnly": false
+}

@@ -1,8 +1,0 @@
-{
-  "id": "book-chap04-09",
-  "name": "第4章 モーダル（入力欄）",
-  "version": "1.0.0",
-  "minAppVersion": "1.4.0",
-  "description": "入力欄を置いたモーダル",
-  "isDesktopOnly": false
-}

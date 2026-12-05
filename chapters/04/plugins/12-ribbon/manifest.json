@@ -1,8 +1,0 @@
-{
-  "id": "book-chap04-12",
-  "name": "第4章 リボン",
-  "version": "1.0.0",
-  "minAppVersion": "1.4.0",
-  "description": "リボンアイコンを押すと Notice を出す",
-  "isDesktopOnly": false
-}

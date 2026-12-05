@@ -1,8 +1,0 @@
-{
-  "id": "book-chap04-06",
-  "name": "第4章 ファイルメニュー",
-  "version": "1.0.0",
-  "minAppVersion": "1.4.0",
-  "description": "ファイルメニューへ項目を追加する",
-  "isDesktopOnly": false
-}

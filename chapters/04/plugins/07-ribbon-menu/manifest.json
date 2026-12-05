@@ -1,8 +1,0 @@
-{
-  "id": "book-chap04-07",
-  "name": "第4章 リボンメニュー",
-  "version": "1.0.0",
-  "minAppVersion": "1.4.0",
-  "description": "リボンアイコンからメニューを開く",
-  "isDesktopOnly": false
-}

@@ -1,8 +1,0 @@
-{
-  "id": "book-chap04-02",
-  "name": "第4章 コマンド（checkCallback）",
-  "version": "1.0.0",
-  "minAppVersion": "1.4.0",
-  "description": "checkCallback で条件を確認してから実行するコマンド",
-  "isDesktopOnly": false
-}

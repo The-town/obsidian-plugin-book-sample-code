@@ -1,0 +1,8 @@
+{
+  "id": "book-chap5-modals-message",
+  "name": "第5章 Modals（メッセージ）",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "メッセージを表示するモーダル",
+  "isDesktopOnly": false
+}
