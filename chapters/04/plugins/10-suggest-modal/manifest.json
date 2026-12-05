@@ -1,0 +1,8 @@
+{
+  "id": "book-chap04-10",
+  "name": "第4章 SuggestModal",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "リストから選ぶ SuggestModal",
+  "isDesktopOnly": false
+}

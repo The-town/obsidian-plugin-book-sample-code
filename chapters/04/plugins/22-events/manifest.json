@@ -1,0 +1,8 @@
+{
+  "id": "book-chap04-22",
+  "name": "第4章 イベント",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "registerEvent の登録形",
+  "isDesktopOnly": false
+}

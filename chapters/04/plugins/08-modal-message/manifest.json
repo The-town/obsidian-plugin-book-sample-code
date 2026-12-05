@@ -1,0 +1,8 @@
+{
+  "id": "book-chap04-08",
+  "name": "第4章 モーダル（メッセージ）",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "メッセージを表示するモーダル",
+  "isDesktopOnly": false
+}

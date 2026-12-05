@@ -1,0 +1,8 @@
+{
+  "id": "book-chap04-23",
+  "name": "第4章 定期実行",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "registerInterval で1秒ごとに Notice を出す",
+  "isDesktopOnly": false
+}

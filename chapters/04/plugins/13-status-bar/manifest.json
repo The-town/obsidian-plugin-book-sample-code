@@ -1,0 +1,8 @@
+{
+  "id": "book-chap04-13",
+  "name": "第4章 ステータスバー",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "ステータスバーへ要素を追加する",
+  "isDesktopOnly": false
+}

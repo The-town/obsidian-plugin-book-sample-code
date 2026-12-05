@@ -1,0 +1,8 @@
+{
+  "id": "book-chap04-20",
+  "name": "第4章 Markdown post processor",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": ":pjcode: をコードとして置き換える",
+  "isDesktopOnly": false
+}

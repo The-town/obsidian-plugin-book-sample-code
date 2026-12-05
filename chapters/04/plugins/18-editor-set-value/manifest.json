@@ -1,0 +1,8 @@
+{
+  "id": "book-chap04-18",
+  "name": "第4章 Editor（setValue）",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "リボンからエディター全体を置き換える",
+  "isDesktopOnly": false
+}

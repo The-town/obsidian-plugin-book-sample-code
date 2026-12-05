@@ -1,0 +1,8 @@
+{
+  "id": "book-chap04-01",
+  "name": "第4章 コマンド（callback）",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "callback で Notice を出すコマンド",
+  "isDesktopOnly": false
+}
