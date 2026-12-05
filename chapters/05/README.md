@@ -4,15 +4,15 @@
 
 プラグインの `main.ts` は、対応する掲載コードと同じ内容です。
 
-## 試す
+## プラグインを試す方法
 
 1. `plugins/` のフォルダを、Vault の `.obsidian/plugins/` にコピーする。
 2. Obsidian を再読み込みする。
 3. 設定 → コミュニティプラグイン で、そのプラグインを有効化する。
 
-コマンド名が `Sample` や `Display modal` のプラグインは、同時に有効化するとコマンドパレット上の名前だけでは区別しにくいです。ひとつずつ有効化する方が確認しやすいです。
+コマンド名が `Sample` や `Display modal` のプラグインは、同時に有効化するとコマンドパレット上の名前だけでは区別しにくいです。
 
-ソースを変えたあとは、このディレクトリで `npm install` と `npm run build` を実行します。ビルドは esbuild のみで、型チェックはしません。
+ソースを変えたあとは、このディレクトリで `npm install` と `npm run build` を実行します。
 
 ## 節とプラグイン
 
@@ -31,7 +31,7 @@
 | 5.4 Modals | [FuzzySuggestModal](listings/5.4_Modals-FuzzySuggestModal) | [5.4_Modals-FuzzySuggestModal](plugins/5.4_Modals-FuzzySuggestModal) |
 | 5.5 Ribbon | [Ribbon](listings/5.5_Ribbon) | [5.5_Ribbon](plugins/5.5_Ribbon) |
 | 5.6 Status bar | [Status bar](listings/5.6_Status_bar) | [5.6_Status_bar](plugins/5.6_Status_bar) |
-| 5.7 Local Storage | [api](listings/5.7_Local_Storage-api) | なし（呼び出しの2行だけ） |
+| 5.7 Local Storage | [api](listings/5.7_Local_Storage-api) | なし |
 | 5.7 Local Storage | [example](listings/5.7_Local_Storage-example) | [5.7_Local_Storage-example](plugins/5.7_Local_Storage-example) |
 | 5.8 View | [views](listings/5.8_View-views)、[main](listings/5.8_View-main) | [5.8_View](plugins/5.8_View) |
 | 5.9 Editor | [setValue](listings/5.9_Editor-setValue) | [5.9_Editor-setValue](plugins/5.9_Editor-setValue) |
@@ -43,12 +43,12 @@
 | 5.12 Vault | [create](listings/5.12_Vault-create) | [5.12_Vault-create](plugins/5.12_Vault-create) |
 | 5.12 Vault | [read](listings/5.12_Vault-read) | [5.12_Vault-read](plugins/5.12_Vault-read) |
 
-`5.7_Local_Storage-api` は `saveLocalStorage` と `loadLocalStorage` の2行だけです。動かす場合は `5.7_Local_Storage-example` を使います。`5.12_Vault-read` は `getFileByPath` を使うため、Obsidian 1.7.2 以降が必要です。
+`5.7_Local_Storage-api` は `saveLocalStorage` と `loadLocalStorage` の2行だけです。動かす場合は `5.7_Local_Storage-example` を使います。
 
 ## 注意
 
 - `5.1_Commands-checkCallback`: コマンドパレットを開くときに `Before check` の通知が出ます。`is_check` を `false` にすると、コマンド一覧に出ません。
-- `5.8_View`: 書籍では View のファイル名が `views.ts`、読み込む側の import は `./view` です。動くプラグインでは import に合わせて `view.ts` にしています。コードの中身は同じです。右側のペインを取れないときは `getRightLeaf()` が `null` になり、その先で失敗します。
+- `5.8_View`: 書籍では View のファイル名が `views.ts`、読み込む側の import は `./view` です。動くプラグインでは import に合わせて `view.ts` にしています。コードの中身は同じです。右側のペインを取れないときは `getRightLeaf()` が `null` になり、失敗します。
 - `5.11_Events-registerEvent`: イベント名が `'<event>'` のままなので、実際のイベントには反応しません。登録の形を示すコードです。
 - `5.11_Events-registerInterval`: 有効化すると1秒ごとに通知が出続けます。確認したら無効化してください。
 - `5.12_Vault-create`: 有効化のたびに Vault 直下へファイル `hogehoge` を作ります。既にあると `create` は失敗します。
