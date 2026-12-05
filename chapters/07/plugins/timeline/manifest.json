@@ -1,8 +1,0 @@
-{
-  "id": "timeline",
-  "name": "Timeline",
-  "version": "1.0.0",
-  "minAppVersion": "1.4.0",
-  "description": "時間軸と作ったページに関するプラグイン",
-  "isDesktopOnly": false
-}
