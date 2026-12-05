@@ -1,0 +1,11 @@
+.stale-note {
+  color: var(--text-warning);
+  font-size: 0.8em;
+  font-style: italic;
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+  padding: 0.5em;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 0.5em;
+  background-color: var(--background-modifier-message);
+}

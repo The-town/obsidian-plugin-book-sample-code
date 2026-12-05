@@ -18,3 +18,4 @@ npm run build
 ## 章
 
 - [第5章 Obsidianを拡張するAPI](chapters/05/README.md)
+- [第7章 サンプルプラグインをハンズオンする](chapters/07/README.md)
